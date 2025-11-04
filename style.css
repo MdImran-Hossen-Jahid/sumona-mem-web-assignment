@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#banner-item{
+    background: palegreen;
+}
+.text-item{
+    margin: auto;
+    width: 400px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.description-item{
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+}
+.btn-item{
+    padding: 12px 25px;
+    border-radius:10px;
+    margin-top: 30px;
+    border: 1px solid chocolate;
+}
+.myself-description{
+    font-size: 1.3rem;
+}
+#Contact-item{
+    background-color: rgb(130, 139, 158);
+}
